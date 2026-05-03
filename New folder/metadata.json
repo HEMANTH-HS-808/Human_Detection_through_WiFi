@@ -1,0 +1,12 @@
+{
+  "name": "Ghost Wall: Skeletal Recon",
+  "description": "A high-tech dashboard for monitoring skeletal tracking and movement analysis, inspired by interactive wall installations.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "Computer Vision",
+    "Real-time Tracking",
+    "Data Visualization"
+  ]
+}

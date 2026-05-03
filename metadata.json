@@ -1,0 +1,6 @@
+{
+  "name": "WiFi Human Detection Visualizer",
+  "description": "A high-fidelity 3D visualization of an ESP32-based WiFi human detection system using CSI signal analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
